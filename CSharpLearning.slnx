@@ -2,4 +2,7 @@
   <Folder Name="/Extras/">
     <Project Path="Extras/Lesson01-Basics/Lesson01-Basics.csproj" />
   </Folder>
+  <Folder Name="/FCC/">
+    <Project Path="FCC/Part1-FirstCode/Part1-FirstCode.csproj" />
+  </Folder>
 </Solution>
