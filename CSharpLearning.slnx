@@ -5,4 +5,7 @@
   <Folder Name="/FCC/">
     <Project Path="FCC/Part1-FirstCode/Part1-FirstCode.csproj" />
   </Folder>
+  <Folder Name="/FCC/Part2-ConsoleApps/">
+    <Project Path="FCC/Part2-ConsoleApps/06-create-guess-the-number-game/06-create-guess-the-number-game.csproj" />
+  </Folder>
 </Solution>
