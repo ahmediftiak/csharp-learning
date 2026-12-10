@@ -11,4 +11,7 @@
     <Project Path="FCC/Part2-ConsoleApps/08-create-a-billing-calculator/08-create-a-billing-calculator.csproj" />
     <Project Path="FCC/Part2-ConsoleApps/09-create-a-log-file-viewer/09-create-a-log-file-viewer.csproj" />
   </Folder>
+  <Folder Name="/FCC/Part3-AddLogic/">
+    <Project Path="FCC/Part3-AddLogic/Module1-BooleanExpressions/Module1-BooleanExpressions.csproj" />
+  </Folder>
 </Solution>
