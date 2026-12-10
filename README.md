@@ -23,9 +23,9 @@ Learning C# and .NET from the ground up, working toward a junior .NET developer 
 ### Foundational C# with Microsoft (freeCodeCamp)
 - **Part 1 – Write Your First Code Using C#**
   - [x] Write Your First C# Code
-  - [ ] Store Data with Variables in C#
-  - [ ] Perform Basic Operations on Numbers in C#
-  - [ ] Add Decision Logic to Your Code in C#
+  - [x] Store Data with Variables in C#
+  - [x] Perform Basic Operations on Numbers in C#
+  - [x] Add Decision Logic to Your Code in C#
 - [ ] Part 2 – Create and Run Simple C# Console Applications
 - [ ] Part 3 – Add Logic to C# Console Applications
 - [ ] Part 4 – Work with Variable Data in C# Console Applications

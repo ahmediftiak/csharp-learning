@@ -7,5 +7,8 @@
   </Folder>
   <Folder Name="/FCC/Part2-ConsoleApps/">
     <Project Path="FCC/Part2-ConsoleApps/06-create-guess-the-number-game/06-create-guess-the-number-game.csproj" />
+    <Project Path="FCC/Part2-ConsoleApps/07-create-a-leaderboard/07-create-a-leaderboard.csproj" />
+    <Project Path="FCC/Part2-ConsoleApps/08-create-a-billing-calculator/08-create-a-billing-calculator.csproj" />
+    <Project Path="FCC/Part2-ConsoleApps/09-create-a-log-file-viewer/09-create-a-log-file-viewer.csproj" />
   </Folder>
 </Solution>

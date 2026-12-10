@@ -1,0 +1,4 @@
+[20:35:36] Application started
+[20:38:13] Application started
+[20:38:27] Application started
+[20:40:04] Application started
